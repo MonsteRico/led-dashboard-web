@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "build": "next build",
     "db:push": "drizzle-kit push",
@@ -33,7 +36,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^20.11.20",
+    "@types/node": "^26.6.12",
     "@types/react": "^18.2.57",
     "@types/react-dom": "^18.2.19",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
@@ -54,6 +57,5 @@
   },
   "ct3aMetadata": {
     "initVersion": "7.32.1"
-  },
-  "packageManager": "npm@9.6.4"
+  }
 }
